@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/uniprot-protein-biology-mcp",
+  "title": "UniProt Protein Biology MCP",
+  "description": "Search UniProtKB proteins, fetch entries by accession, query by gene or organism, and functions.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/uniprot-protein-biology-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/uniprot-protein-biology-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://uniprot-protein-biology-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
